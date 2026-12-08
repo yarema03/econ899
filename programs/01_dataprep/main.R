@@ -1,0 +1,6 @@
+source("programs/config.R")
+load_packages()
+source("programs/01_dataprep/01_clean.R")
+source("programs/01_dataprep/02_variables.R")
+rm(raw,us,standard,nonfinancial,eligible,deduplicated,excluded_records,clean,df)
+gc()

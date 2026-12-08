@@ -1,12 +1,9 @@
-# Raw data folder
+# Raw data
 
-This folder will contain all raw data, including data you have collected youself
-as well as data downloaded or received from other sources.
+Place the original WRDS Compustat Quarterly extract here. It must not be edited.
 
-- Be sure to provide provenance information for all raw data, either in this
-  README or in the main README for this replication package.
-- If you have collected the data yourself and it is non-confidential, include it
-  in the GitHub replication package.
-- If the data cannot be directly included in the replication package
-  - Include code in your setup program to download it to the correct folder OR
-  - Provide instructions on how to obtain the raw data and where to put it.
+Fields in the original extract:
+
+`costat,curcdq,datafmt,indfmt,consol,tic,datadate,gvkey,conm,cik,fyr,fic,ipodate,sic,fqtr,fyearq,pdateq,rdq,atq,ceqq,cheq,chq,cogsq,cshoq,dlcq,dlttq,dpq,dvpq,gdwlq,intanq,invtq,ltq,niq,oiadpq,oibdpq,ppentq,pstkq,rectq,saleq,xintq,xrdq,xsgaq,capxy,oancfy,dvpspq,mkvaltq,prccq`
+
+The exact extraction date and query settings are unavailable. The supplied original extract is needed for exact replication.

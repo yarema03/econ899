@@ -1,0 +1,6 @@
+source("programs/config.R")
+load_packages()
+if (!exists("scale_data",inherits=FALSE)) source("programs/02_analysis/01_models.R")
+source("programs/02_analysis/13_table_helpers.R")
+source("programs/03_appendix/01_TableA1.R")
+write_table("tableA1",c("Restriction","Observations","Firms"),lapply(seq_len(nrow(flow)),function(i)c(flow$stage[i],fmt_int(flow$observations[i]),fmt_int(flow$companies[i]))),"Restrictions are applied sequentially; fixed-effect singletons are removed recursively.")
